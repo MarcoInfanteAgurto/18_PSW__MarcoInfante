@@ -63,6 +63,12 @@ class CalificacionesTest {
         assertFalse(calificaciones.estaAprobado(5));
     }
 
+    @Test
+    @DisplayName("Promedio 10 -> desaprobado")
+    void estaAprobado_promedio10_esFalse() {
+        assertFalse(calificaciones.estaAprobado(10));
+    }
+
     // ---------- 3. Reto: octavo caso de prueba ----------
 
     /*
